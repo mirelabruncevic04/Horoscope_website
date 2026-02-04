@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="sr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Horoskop - Kosmički Horoskop</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="header-content">
+          <div class="logo-section">
+            <div class="logo">
+              <img src="../img_logo/img2-removebg-preview.png" alt="" />
+                <circle
+                  cx="50"
+                  cy="50"
+                  r="45"
+                  fill="none"
+                  stroke="url(#grad1)"
+                  stroke-width="3"
+                />
+                <path
+                  d="M50 15 L55 35 L75 35 L60 47 L65 65 L50 53 L35 65 L40 47 L25 35 L45 35 Z"
+                  fill="url(#grad1)"
+                />
+                <defs>
+                  <linearGradient
+                    id="grad1"
+                    x1="0%"
+                    y1="0%"
+                    x2="100%"
+                    y2="100%"
+                  >
+                    <stop
+                      offset="0%"
+                      style="stop-color: #8b5cf6; stop-opacity: 1"
+                    />
+                    <stop
+                      offset="100%"
+                      style="stop-color: #c084fc; stop-opacity: 1"
+                    />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <div class="site-title">
+              <h1 data-translate="siteTitle">Kosmički Horoskop</h1>
+            </div>
+          </div>
+          <nav>
+            <ul>
+              <li>
+                <a href="../pocetna/index.html" data-translate="navHome"
+                  >Početna</a
+                >
+              </li>
+              <li>
+                <a href="../ohoroskopu/index.html" data-translate="navAbout"
+                  >O Horoskopu</a
+                >
+              </li>
+              <li>
+                <a
+                  href="../horoskop/index.html"
+                  class="active"
+                  data-translate="navHoroscope"
+                  >Horoskop</a
+                >
+              </li>
+              <li>
+                <a href="../kontakt/index.html" data-translate="navContact"
+                  >Kontakt</a
+                >
+              </li>
+              <li>
+                <a href="../login/index.html" data-translate="navLogin"
+                  >Login</a
+                >
+              </li>
+            </ul>
+          </nav>
+          <div class="language-switcher">
+            <button class="lang-btn active" data-lang="sr">SRP</button>
+            <button class="lang-btn" data-lang="en">ENG</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <h2 data-translate="horoscopeTitle">Dnevni Horoskop</h2>
+          <p data-translate="horoscopeSubtitle">
+            Izaberite svoj znak i saznajte šta vam danas donose zvezde
+          </p>
+        </div>
+      </section>
+
+      <div id="login-warning" class="login-warning hidden">
+        <div class="container">
+          <div class="warning-box">
+            <span class="warning-icon">🔒</span>
+            <p data-translate="loginWarning">
+              Morate biti prijavljeni da biste videli horoskop. Molimo vas da se
+              prijavite.
+            </p>
+            <a
+              href="../login/index.html"
+              class="warning-btn"
+              data-translate="loginButton"
+              >Prijavite se</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <section class="zodiac-signs">
+        <div class="container">
+          <div class="zodiac-grid">
+            <div class="zodiac-card" data-sign="aries">
+              <div class="zodiac-icon">♈</div>
+              <h3 data-translate="aries">Ovan</h3>
+              <p class="zodiac-dates" data-translate="ariesDates">
+                21. mart - 19. april
+              </p>
+              <button class="read-btn" data-translate="readMore">
+                Pročitaj horoskop
+              </button>
+            </div>
+
+            <div class="zodiac-card" data-sign="taurus">
+              <div class="zodiac-icon">♉</div>
+              <h3 data-translate="taurus">Bik</h3>
+              <p class="zodiac-dates" data-translate="taurusDates">
+                20. april - 20. maj
+              </p>
+              <button class="read-btn" data-translate="readMore">
+                Pročitaj horoskop
+              </button>
+            </div>
+
+            <div class="zodiac-card" data-sign="gemini">
+              <div class="zodiac-icon">♊</div>
+              <h3 data-translate="gemini">Blizanci</h3>
+              <p class="zodiac-dates" data-translate="geminiDates">
+                21. maj - 20. jun
+              </p>
+              <button class="read-btn" data-translate="readMore">
+                Pročitaj horoskop
+              </button>
+            </div>
+
+            <div class="zodiac-card" data-sign="cancer">
+              <div class="zodiac-icon">♋</div>
+              <h3 data-translate="cancer">Rak</h3>
+              <p class="zodiac-dates" data-translate="cancerDates">
+                21. jun - 22. jul
+              </p>
+              <button class="read-btn" data-translate="readMore">
+                Pročitaj horoskop
+              </button>
+            </div>
+
+            <div class="zodiac-card" data-sign="leo">
+              <div class="zodiac-icon">♌</div>
+              <h3 data-translate="leo">Lav</h3>
+              <p class="zodiac-dates" data-translate="leoDates">
+                23. jul - 22. avgust
+              </p>
+              <button class="read-btn" data-translate="readMore">
+                Pročitaj horoskop
+              </button>
+            </div>
+
+            <div class="zodiac-card" data-sign="virgo">
+              <div class="zodiac-icon">♍</div>
+              <h3 data-translate="virgo">Devica</h3>
+              <p class="zodiac-dates" data-translate="virgoDates">
+                23. avgust - 22. septembar
+              </p>
+              <button class="read-btn" data-translate="readMore">
+                Pročitaj horoskop
+              </button>
+            </div>
+
+            <div class="zodiac-card" data-sign="libra">
+              <div class="zodiac-icon">♎</div>
+              <h3 data-translate="libra">Vaga</h3>
+              <p class="zodiac-dates" data-translate="libraDates">
+                23. septembar - 22. oktobar
+              </p>
+              <button class="read-btn" data-translate="readMore">
+                Pročitaj horoskop
+              </button>
+            </div>
+
+            <div class="zodiac-card" data-sign="scorpio">
+              <div class="zodiac-icon">♏</div>
+              <h3 data-translate="scorpio">Škorpija</h3>
+              <p class="zodiac-dates" data-translate="scorpioDates">
+                23. oktobar - 21. novembar
+              </p>
+              <button class="read-btn" data-translate="readMore">
+                Pročitaj horoskop
+              </button>
+            </div>
+
+            <div class="zodiac-card" data-sign="sagittarius">
+              <div class="zodiac-icon">♐</div>
+              <h3 data-translate="sagittarius">Strelac</h3>
+              <p class="zodiac-dates" data-translate="sagittariusDates">
+                22. novembar - 21. decembar
+              </p>
+              <button class="read-btn" data-translate="readMore">
+                Pročitaj horoskop
+              </button>
+            </div>
+
+            <div class="zodiac-card" data-sign="capricorn">
+              <div class="zodiac-icon">♑</div>
+              <h3 data-translate="capricorn">Jarac</h3>
+              <p class="zodiac-dates" data-translate="capricornDates">
+                22. decembar - 19. januar
+              </p>
+              <button class="read-btn" data-translate="readMore">
+                Pročitaj horoskop
+              </button>
+            </div>
+
+            <div class="zodiac-card" data-sign="aquarius">
+              <div class="zodiac-icon">♒</div>
+              <h3 data-translate="aquarius">Vodolija</h3>
+              <p class="zodiac-dates" data-translate="aquariusDates">
+                20. januar - 18. februar
+              </p>
+              <button class="read-btn" data-translate="readMore">
+                Pročitaj horoskop
+              </button>
+            </div>
+
+            <div class="zodiac-card" data-sign="pisces">
+              <div class="zodiac-icon">♓</div>
+              <h3 data-translate="pisces">Ribe</h3>
+              <p class="zodiac-dates" data-translate="piscesDates">
+                19. februar - 20. mart
+              </p>
+              <button class="read-btn" data-translate="readMore">
+                Pročitaj horoskop
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="horoscope-modal" class="modal hidden">
+      <div class="modal-overlay"></div>
+      <div class="modal-content">
+        <button class="close-modal">&times;</button>
+        <div class="modal-header">
+          <div class="modal-icon" id="modal-icon"></div>
+          <h2 id="modal-title"></h2>
+        </div>
+        <div class="modal-body">
+          <p id="modal-text"></p>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="container">
+        <p data-translate="footer">
+          &copy; 2025 Kosmički Horoskop. Sva prava zadržana.
+        </p>
+      </div>
+    </footer>
+
+    <script src="../shared/translations.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
